@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;900&display=swap');
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #0f0f0f;
+    font-family: "Poppins", sans-serif;
+    color: #f1f1f1;
+}
+
+header {
+    background-color: #161616;
+    padding: 10px 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-bottom: 2px solid #e63946;
+}
+
+header .navigation {
+    display: flex;
+    gap: 35px;
+}
+
+header .navigation a {
+    color: #f1f1f1;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 500;
+}
+
+header .navigation a:hover {
+    color: #e63946;
+}
+
+.product_list {
+    padding: 40px 30px;
+}
+
+.product_list h1 {
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+    color: #f1f1f1;
+    margin-bottom: 30px;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    border-bottom: 1px solid #2e2e2e;
+    padding-bottom: 16px;
+}
+
+.product_cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 18px;
+    justify-content: center;
+}
+
+.card {
+    width: 200px;
+    background-color: #1a1a1a;
+    border: 1px solid #2a2a2a;
+    cursor: pointer;
+}
+
+.card:hover {
+    border-color: #e63946;
+}
+
+.card_top img {
+    width: 100%;
+    height: 140px;
+    object-fit: cover;
+}
+
+.card_bottom {
+    padding: 10px 12px 14px;
+}
+
+.card_bottom h2 {
+    font-size: 13px;
+    margin: 0 0 6px;
+    color: #ddd;
+    font-weight: 600;
+}
+
+.card_bottom p {
+    font-size: 14px;
+    color: #e63946;
+    margin: 0;
+    font-weight: 700;
+}
+
+.cart_card {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    background-color: #1e1e1e;
+    border: 1px solid #2e2e2e;
+    padding: 12px 15px;
+    margin: 10px auto;
+    max-width: 520px;
+    position: relative;
+}
+
+.cart_image img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+}
+
+.cart_info {
+    flex: 1;
+}
+
+.cart_info h2 {
+    font-size: 14px;
+    margin: 0 0 4px;
+    color: #f1f1f1;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    max-width: 220px;
+}
+
+.cart_info p {
+    margin: 0;
+    font-size: 13px;
+    color: #e63946;
+    font-weight: 600;
+}
+
+.cart_quantity {
+    display: flex;
+    align-items: center;
+}
+
+.cart_quantity div {
+    width: 32px;
+    height: 32px;
+    border: 1px solid #2e2e2e;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    font-size: 16px;
+    color: #f1f1f1;
+    background-color: #161616;
+}
+
+.cart_quantity div:hover {
+    background-color: #e63946;
+    color: #fff;
+    border-color: #e63946;
+}
+
+.close {
+    position: absolute;
+    right: 12px;
+    top: 8px;
+    cursor: pointer;
+    font-size: 14px;
+    color: #888;
+}
+
+.close:hover {
+    color: #e63946;
+}
+
+.empty_cart {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.empty_cart h1 {
+    font-size: 28px;
+    color: #f1f1f1;
+    font-weight: 700;
+}
+
+.empty_cart img {
+    width: 110px;
+    margin-top: 20px;
+    opacity: 0.3;
+    filter: invert(1);
+}
+
+.auth_box {
+    width: 320px;
+    margin: 50px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    background-color: #1e1e1e;
+    padding: 30px;
+    border: 1px solid #2e2e2e;
+}
+
+.auth_box div {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.auth_box label {
+    font-size: 13px;
+    color: #aaa;
+}
+
+.auth_box input {
+    padding: 9px 12px;
+    background-color: #161616;
+    border: 1px solid #2e2e2e;
+    color: #f1f1f1;
+    font-size: 14px;
+    outline: none;
+    font-family: "Poppins", sans-serif;
+}
+
+.auth_box input:focus {
+    border-color: #e63946;
+}
+
+.auth_box button {
+    padding: 11px;
+    background-color: #e63946;
+    color: #fff;
+    border: none;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-top: 6px;
+    font-family: "Poppins", sans-serif;
+}
+
+.auth_box button:hover {
+    background-color: #c1121f;
+}
